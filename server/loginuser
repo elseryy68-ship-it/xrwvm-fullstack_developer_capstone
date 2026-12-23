@@ -1,0 +1,7 @@
+Command:
+curl -X POST "http://localhost:8000/djangoapp/login" \
+-H "Content-Type: application/json" \
+-d '{"userName": "yousefelsery", "password": "[REDACTED]"}'
+
+Output:
+{"userName": "yousefelsery", "status": "Authenticated"}
